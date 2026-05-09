@@ -18,3 +18,5 @@ def multiply(a, b):
 print(multiply(2, 3))
 
 print('Temporary Work')
+
+print(10/0)
